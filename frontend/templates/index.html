@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Fake News Detection</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📰 Fake News Detection</h1>
+
+        <p>
+            Stacking Ensemble:
+            LR + NB + SVM + RF + Meta Model
+        </p>
+
+        <textarea
+            id="newsInput"
+            placeholder="Paste news article here..."
+        ></textarea>
+
+        <button id="analyzeBtn">
+            Analyze News
+        </button>
+
+        <div id="result"></div>
+
+        <div id="scores"></div>
+
+    </div>
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}"
+    ></script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+venv/
+venvx/
+.env
+
+.ipynb_checkpoints/
+
+data/processed/
+
+models/*.joblib
+
+analysis/*.png
+
+.DS_Store
